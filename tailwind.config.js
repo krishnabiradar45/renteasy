@@ -1,0 +1,1 @@
+module.exports = { content: ['./index.html', './src/**/*.{js,jsx}'], theme: { extend: { colors: { ink: '#17251f', forest: '#204f3e', moss: '#d7e5d6', paper: '#f7f8f5', lime: '#c8e86a' }, fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Manrope', 'sans-serif'] } } }, plugins: [] };
