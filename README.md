@@ -62,6 +62,7 @@ Customer: `POST /api/bookings`, `GET /api/bookings`, `PATCH /api/bookings/:id` (
 Shared: `GET /api/notifications`, `PATCH /api/profile`.
 
 ## Notes
+- Listing prices are entered and displayed in Indian rupees (INR, ₹).
 
 - Passwords are hashed with bcryptjs. Sessions are stored in SQLite with HTTP-only cookies. Role checks and parameterized SQL protect private operations.
 - Approved booking date ranges cannot overlap. Rental estimates use calendar days, rounded-up weeks or 30-day months depending on the listing period.
