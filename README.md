@@ -1,4 +1,4 @@
-# RentEase
+# renteasy
 
 A responsive rental platform for homes, shops, electronics and furniture. Built with React, Vite, Express, SQLite and session authentication.
 
