@@ -67,7 +67,8 @@ Shared: `GET /api/notifications`, `PATCH /api/profile`.
 - Approved booking date ranges cannot overlap. Rental estimates use calendar days, rounded-up weeks or 30-day months depending on the listing period.
 - The online payment option is deliberately marked **not connected**. It records the preference and `not_connected` status; no payment is processed. Offline requests record `unpaid`.
 - Listing covers accept public image URLs. Cloudinary credentials are not included; configure Cloudinary before enabling managed image uploads.
-- Location text is stored and displayed. OpenStreetMap tiles/geocoding are not configured yet.
+- The Explore page includes an AI rental assistant. Set `OPENAI_API_KEY` in `.env` (and optionally `OPENAI_MODEL`) to enable conversational recommendations grounded in currently active listings. The key stays on the server; the assistant needs internet access and a configured OpenAI API account.
+- Location text is stored and displayed. Search includes a “Use my location” option that requests browser geolocation permission and resolves the coordinates to a place name with OpenStreetMap Nominatim; device location requires a secure context (HTTPS or localhost).
 - Search, category, location and price filters are supported. Contact owner opens an email link. Contact page form is a demo and does not deliver email.
 - Notifications are persisted and created when a booking is requested or its status changes. The current UI does not include a notification center.
 - Reviews are supported by the API for completed rentals; review entry UI is not included yet. Profile editing covers name/phone; password change is not included.
