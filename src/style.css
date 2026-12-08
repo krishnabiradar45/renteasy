@@ -829,3 +829,14 @@ body{
     border-radius:20px;
   }
 }
+
+.search-box>.button-green{
+  color:#fff;
+  background:linear-gradient(135deg,#62a8f4,#5368e8);
+  box-shadow:0 8px 20px rgba(83,104,232,.23);
+}
+
+.search-box>.button-green:hover{
+  background:linear-gradient(135deg,#4e96e7,#4558d3);
+  box-shadow:0 12px 24px rgba(83,104,232,.3);
+}
